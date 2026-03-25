@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    flex-direction: column;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+  background: linear-gradient(135deg,rgb(185, 91, 107), rgb(192, 121, 160));
+    
+
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.container{
+    text-align: center;
+    width: 300px;
+    margin-top: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+
+.perfil img{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    margin-top: 10px;
+    box-shadow: 0 0 20px rgba(14, 3, 11, 0.733);
+ 
+
+}
+
+h1{
+    
+    font-size:40px;
+    font-family: 'Pacifico', cursive;
+    
+    color: rgb(255, 255, 255);
+    font-weight: 100;
+    
+}
+
+
+
+.perfil{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    
+}
+
+
+.links{
+    width: 300px;
+}
+
+
+.links a{
+     display: block;
+     text-align: center;
+    
+     background: #974b77;
+     color: white;
+     text-decoration: none;
+
+     padding: 15px;
+     margin-bottom: 10px;
+     border-radius: 10px;
+
+     transition: 0.3s;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 10px;
+
+
+     
+
+}
+
+.links a img{
+    width: 20px;
+    height: 20px;
+    
+}
+
+
+
+
+
+
+.links a:hover{
+    background: #a56498;
+    transform: scale(1.05);
+
+
+    
+
+
+}
+
+
+
+footer p{
+    margin-top: 70px;
+    padding: 30px;
+    font-size: 12px;
+    color: rgba(70, 67, 67, 0.76);
+    
+    
+}
+
+
+.perfil p{
+    padding: 10px;
+    font-family: 'Cookie', cursive;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+   
+}
+
